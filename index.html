@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GST Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="calculator">
+
+    <h2>GST Calculator</h2>
+
+    <input type="number" id="amount" placeholder="Enter Amount">
+
+    <select id="gst">
+        <option value="5">5%</option>
+        <option value="12">12%</option>
+        <option value="18" selected>18%</option>
+        <option value="28">28%</option>
+    </select>
+
+    <div class="buttons">
+        <button onclick="addGST()">Add GST</button>
+        <button onclick="removeGST()">Remove GST</button>
+        <button onclick="clearData()">Clear</button>
+    </div>
+
+    <div class="result">
+        <p><b>GST Amount:</b> <span id="gstAmount">0.00</span></p>
+        <p><b>Total Amount:</b> <span id="totalAmount">0.00</span></p>
+    </div>
+
+</div>
+<div class="buttons">
+    <a href="https://digitalheroesco.com" target="_blank">
+        <button class="heroBtn">Built for Digital Heroes</button>
+    </a>
+</div>
+
+<div class="developer">
+    <p><strong>Developed By:</strong> Harshal Samadhan Bachhav</p>
+    <p><strong>Email:</strong> harshalb205@gmail.com</p>
+</p>
+</div>
+<script src="script.js"></script>
+
+</body>
+</html>
